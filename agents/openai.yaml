@@ -1,0 +1,4 @@
+interface:
+  display_name: "ASO Optimizer"
+  short_description: "AI search content optimization checks"
+  default_prompt: "Use $aso-optimizer to review this blog post or landing page for AI search readiness."
